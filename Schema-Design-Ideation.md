@@ -22,6 +22,7 @@ Medals belong to Olympians, but they also belong to Events. Both Events and Olym
 
 So, it seems reasonable to have four tables:
 - Olympian
+  - name
   - sex
   - age
   - height
