@@ -18,9 +18,9 @@ Nowhere in the specifications is mention of any other Olympics than the 2016 Sum
 
 The first 6 attributes are squarely things to care about under the Olympians table. 
 
-Medals belong to Olympians, but they also belong to Events. Both Events and Olympians belong to Sports, which is a little uncomfortable philosophically but sound schematically.
+Medals belong to Olympians, but they also belong to Events. Both Events and Olympians belong to Sports, which is a little uncomfortable philosophically but sound schematically. That said, perhaps in the future breaking out sports into its own table would be useful. For now, I'm going to keep it as a column on both Olympian and Event.
 
-So, it seems reasonable to have four tables:
+So, it seems reasonable to have three tables:
 - Olympian
   - name
   - sex
@@ -28,12 +28,10 @@ So, it seems reasonable to have four tables:
   - height
   - weight
   - team
-  - sportId
+  - sport
 - Event
   - name
-  - sportId
-- Sport
-  - name
+  - sport
 - OlympianEvent
   - eventId
   - olympianId
