@@ -3,10 +3,6 @@
 Olympians.find_all({
   attributes: ['name', 'team', 'age'],
   include: [
-  { 
-    model: Sports,
-    as: 'Sport'
-  },
   {
     model: OlympianEvents,
     as: 'total_medals_won',
